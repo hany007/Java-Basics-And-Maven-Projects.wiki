@@ -11,7 +11,8 @@ Object means a real word entity such as pen, chair, table etc. Object-Oriented P
 * Abstraction
 * Encapsulation
 
-##Object##:Any entity that has state and behavior is known as an object. For example: chair, pen, table, keyboard, bike etc. It can be physical and logical.
+##Object##:->
+Any entity that has state and behavior is known as an object. For example: chair, pen, table, keyboard, bike etc. It can be physical and logical.
 
 
 
